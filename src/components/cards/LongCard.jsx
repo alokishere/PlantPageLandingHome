@@ -11,7 +11,7 @@ const LongCard = ({
   const isEven = index % 2 === 0;
 
   return (
-    <div className="relative w-full max-w-5xl mx-auto m-5">
+    <div className="relative w-full max-w-5xl mx-auto mt-30">
       <div
         style={{ flexDirection: isEven ? "row" : "row-reverse" }}
         className="relative flex items-center justify-between rounded-[100px] px-12 border border-white/20 bg-white/5 backdrop-blur-sm shadow-[0_20px_60px_rgba(0,0,0,0.5)] overflow-visible"
@@ -21,7 +21,7 @@ const LongCard = ({
           <img
             src={image}
             alt={title}
-            className="h-full w-full object-cover drop-shadow-2xl scale-170"
+            className="h-full w-full object-cover drop-shadow-2xl scale-160"
           />
         </div>
 

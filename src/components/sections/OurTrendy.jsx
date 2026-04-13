@@ -22,7 +22,7 @@ const OurTrendy = () => {
       }}/>
       {
         plantdata.map((plant,index)=>{
-            return <LongCard key={index} image={plant.image} title={plant.title} description={plant.description} price={plant.price}/>
+            return <LongCard key={index} index={index} image={plant.image} title={plant.title} description={plant.description} price={plant.price}/>
         })
       }
        
